@@ -12,7 +12,7 @@
 * Response body payload:
   * JSON object containing the following fields:
     * `{field name}` ({type}): {field description}.
-  * `{Header}`: {header description}.
+  * `{header}`: {header description}.
 * Response status codes:
   * `{code}`: {expected result description}.
 * Service layer exceptions handled by `{IExceptionHandler} implementation name`.
