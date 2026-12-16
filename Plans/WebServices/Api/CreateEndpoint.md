@@ -1,5 +1,5 @@
 ## Create new endpoint in the `{Controller Name}Controller` based on following spec:
-### {Project Name} layer project:
+### {Project Name} API layer project:
 * Request method: {HTTP method}.
 * Request path: `/api/v{version:apiVersion}/{relative path name}`.
 * Request path params:
@@ -17,7 +17,7 @@
 * Response status codes:
   * `{code}`: {expected result description}.
 * Service layer exceptions handled by `{IExceptionHandler} implementation name`.
-### Service layer project:
+### {Project Name} service layer project:
 * Handler service: `{service implementation name}`.
 * Handler service method: `{method name}`.
 * Request model name : `{request model name}`.
