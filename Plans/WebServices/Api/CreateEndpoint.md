@@ -31,6 +31,9 @@
 ## Tests: 
 * None: The tests for this endpoint will be implemented in a separate test project.
 
+## Documentation
+* Include XML documentation on all new added interfaces, classes and methods.
+
 ## Boundary conditions:
 * Projects:
   * {Project Name}.
