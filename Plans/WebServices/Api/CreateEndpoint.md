@@ -1,4 +1,5 @@
 ## Create new endpoint in the `{Controller Name}Controller` based on following spec:
+
 ### {Project Name} API layer project:
 * Request method: {HTTP method}.
 * Request path: `/api/v{version:apiVersion}/{relative path name}`.
@@ -17,6 +18,7 @@
 * Response status codes:
   * `{code}`: {expected result description}.
 * Service layer exceptions handled by `{IExceptionHandler} implementation name`.
+ 
 ### {Project Name} service layer project:
 * Handler service: `{service implementation name}`.
 * Handler service method: `{method name}`.
@@ -25,5 +27,14 @@
 * Validation rules:
   * `{field name}`: {validation rule}.
 * Validation errors localised using `{IStringLocalizer<marker type>}` and returned as a `ValidationException` with a list of validation errors.
+ 
 ### Tests: 
 * None: The tests for this endpoint will be implemented in a separate test project.
+
+## Boundary conditions:
+* Projects:
+  * {Project Name}.
+* Controllers:
+  * {Controller Name}.
+* Services:
+  * {Service Name}.
