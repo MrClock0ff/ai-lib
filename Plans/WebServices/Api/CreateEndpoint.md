@@ -2,9 +2,13 @@
 ### {Project Name} layer project:
 * Request method: {HTTP method}.
 * Request path: `/api/v{version:apiVersion}/{relative path name}`.
+* Request path params:
+  * `{param name}` ({type}, {optional/required}): {param description}. Default {value}.
 * Request body payload:
   * JSON object containing the following fields:
-    * `{field name}` ({type}, {option/required}): {field description}. Default {value}.
+    * `{field name}` ({type}, {optional/required}): {field description}. Default {value}.
+* Request query params:
+  * `{param name}` ({type}, {optional/required}): {param description}. Default {value}.
 * Response body payload:
   * JSON object containing the following fields:
     * `{field name}` ({type}): {field description}.
