@@ -7,6 +7,7 @@
 * Request body payload:
   * JSON object containing the following fields:
     * `{field name}` ({type}, {optional/required}): {field description}. Default {value}.
+  * `{header}`: {header description}. 
 * Request query params:
   * `{param name}` ({type}, {optional/required}): {param description}. Default {value}.
 * Response body payload:
