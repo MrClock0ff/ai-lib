@@ -30,6 +30,8 @@
 * Validation rules:
   * `{field name}`: {validation rule}.
 * Validation errors localised using `{IStringLocalizer<marker type>}` and returned as a `ValidationException` with a list of validation errors.
+* Handler exceptions:
+  * `{exception type}` condition description.
  
 ## Tests: 
 * None: The tests for this endpoint will be implemented in a separate test project.
