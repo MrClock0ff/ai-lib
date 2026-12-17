@@ -11,9 +11,12 @@
   * `{header}`: {header description}. 
 * Request query params:
   * `{param name}` ({type}, {optional/required}): {param description}. Default {value}.
+* Request headers:
+  * `{header}`: {header description}.
 * Response body payload:
   * JSON object containing the following fields:
     * `{field name}` ({type}): {field description}.
+* Response headers:
   * `{header}`: {header description}.
 * Response status codes:
   * `{code}`: {expected result description}.
